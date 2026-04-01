@@ -1,0 +1,52 @@
+# ─── Quartus II / Prime generated output ─────────────────────
+db/
+incremental_db/
+output_files/
+simulation/
+*.sof
+*.pof
+*.jdi
+*.pin
+*.smsg
+*.rpt
+*.summary
+*.done
+*.flow.rpt
+*.map.rpt
+*.fit.rpt
+*.asm.rpt
+*.sta.rpt
+*.qws
+*.bak
+*.orig
+
+# ─── Platform Designer / QSYS generated HDL ──────────────────
+*/synthesis/
+*/simulation/
+*.sopcinfo
+*.qip
+*.qsys.bak
+
+# ─── Nios II Eclipse workspace ────────────────────────────────
+**/Debug/
+**/Release/
+**/.metadata/
+**/*.o
+**/*.d
+**/*.elf
+**/*.objdump
+**/create-this-app
+**/create-this-bsp
+**/Makefile
+**/.cproject
+**/.project
+**/.settings/
+
+# ─── SignalTap files (large, board-specific) ──────────────────
+*.stp
+
+# ─── OS noise ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*~
